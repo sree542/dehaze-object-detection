@@ -1,0 +1,15 @@
+# Ignore dataset directory containing images/labels
+ dataset/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Checkpoints and outputs
+checkpoints/
+outputs/
+
+de_haze_model*/
